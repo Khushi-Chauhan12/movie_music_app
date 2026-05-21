@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="hero">
+
+<h1>
+🎬 RecommendFlix AI
+</h1>
+
+<p>
+Unlimited Movies & Music
+</p>
+
+</div>
+
+
+<div class="container">
+
+<input
+id="search"
+placeholder="Search movies/music..."
+>
+
+<button onclick="searchMovie()">
+
+Search
+
+</button>
+
+<button onclick="voiceSearch()">
+
+🎤 Voice Search
+
+</button>
+
+
+<h2>🎬 Movies</h2>
+
+<div id="movies" class="row"></div>
+
+
+<h2>🎵 Songs</h2>
+
+<div id="songs" class="row"></div>
+
+
+<h2>🤖 AI Chatbot</h2>
+
+<input
+id="chatInput"
+placeholder="Ask AI..."
+>
+
+<button onclick="chatAI()">
+
+Ask AI
+
+</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
